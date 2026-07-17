@@ -1,0 +1,40 @@
+{
+  "name": "final-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "cross-env ANALYZE=true next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@next/bundle-analyzer": "^16.0.3",
+    "@studio-freight/lenis": "^1.0.42",
+    "axios": "^1.13.2",
+    "gsap": "^3.13.0",
+    "locomotive-scroll": "^4.1.4",
+    "next": "^16.0.7",
+    "nodemailer": "^7.0.10",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-simple-typewriter": "^5.0.1",
+    "resend": "^6.9.2",
+    "swiper": "^12.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/locomotive-scroll": "^4.1.4",
+    "@types/node": "^20",
+    "@types/nodemailer": "^7.0.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "baseline-browser-mapping": "^2.9.19",
+    "cross-env": "^10.1.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.3",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
